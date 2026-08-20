@@ -1,0 +1,25 @@
+Enter number of productions: 8
+Enter productions:
+Use # for epsilon.
+E=TX
+X=+TY
+X=#
+T=FY
+Y=*FY
+Y=#
+F=(E)
+F=i
+
+FIRST sets:
+FIRST(E) = { ( i }
+FIRST(X) = { + # }
+FIRST(T) = { ( i }
+FIRST(Y) = { * # }
+FIRST(F) = { ( i }
+
+FOLLOW sets:
+FOLLOW(E) = { ( i $ ) }
+FOLLOW(X) = { + # $ ) }
+FOLLOW(T) = { ( i + $ ) * }
+FOLLOW(Y) = { * # $ ) + }
+FOLLOW(F) = { ( i * $ ) + }
